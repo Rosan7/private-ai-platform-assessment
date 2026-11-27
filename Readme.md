@@ -7,17 +7,46 @@ fairness evaluation without external AI APIs.
 
 ## Setup and Execution
 
-**Prerequisites:** Python 3.11 and an internet connection for
-the initial embedding model download.
+### Prerequisites
+- Python 3.11
+- Internet connection for the initial dependency and model download
+- No GPU or paid API key required
+
+### 1. Create a virtual environment (recommended)
+
+```bash
+python -m venv venv
+```
+
+Activate on Windows (PowerShell):
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Activate on Linux/macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
+```
+
+### 3. Run the complete demonstration
+
+```bash
 python run_all.py
 ```
 
-The runner executes document retrieval, evaluation, resume
-ranking, fairness analysis and automated tests. Subsequent
-model inference runs locally.
+### 4. Run automated tests
+
+```bash
+python -m pytest -v
+```
 
 ## Architecture
 
