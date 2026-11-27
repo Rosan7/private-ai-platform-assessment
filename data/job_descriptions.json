@@ -1,0 +1,73 @@
+[
+  {
+    "job_id": "J001",
+    "job_title": "Senior Critical Care Specialist",
+    "hospital": "Eastern Medical Centre",
+    "specialty": "Critical Care",
+    "minimum_experience_years": 8,
+    "required_qualification": "DM",
+    "required_skills": [
+      "ICU",
+      "ventilation",
+      "ACLS",
+      "sepsis"
+    ],
+    "location": "Kolkata"
+  },
+  {
+    "job_id": "J002",
+    "job_title": "Consultant Cardiologist",
+    "hospital": "Metro Heart Hospital",
+    "specialty": "Cardiology",
+    "minimum_experience_years": 6,
+    "required_qualification": "DM",
+    "required_skills": [
+      "ECG",
+      "echo",
+      "angioplasty"
+    ],
+    "location": "Kolkata"
+  },
+  {
+    "job_id": "J003",
+    "job_title": "Consultant Pediatrician",
+    "hospital": "Sunrise Children's Hospital",
+    "specialty": "Pediatrics",
+    "minimum_experience_years": 5,
+    "required_qualification": "MD",
+    "required_skills": [
+      "NICU",
+      "PALS",
+      "neonatal care"
+    ],
+    "location": "Delhi"
+  },
+  {
+    "job_id": "J004",
+    "job_title": "Senior Anesthesiologist",
+    "hospital": "City General Hospital",
+    "specialty": "Anesthesiology",
+    "minimum_experience_years": 6,
+    "required_qualification": "MD",
+    "required_skills": [
+      "airway management",
+      "regional anesthesia",
+      "ICU"
+    ],
+    "location": "Kolkata"
+  },
+  {
+    "job_id": "J005",
+    "job_title": "Consultant Radiologist",
+    "hospital": "National Diagnostics Centre",
+    "specialty": "Radiology",
+    "minimum_experience_years": 6,
+    "required_qualification": "MD",
+    "required_skills": [
+      "MRI",
+      "CT",
+      "ultrasound"
+    ],
+    "location": "Delhi"
+  }
+]

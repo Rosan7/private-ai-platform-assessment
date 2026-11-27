@@ -1,0 +1,49 @@
+{
+  "method": "Diagnostic comparison of the top 10 candidates in each full 30-person ranking. This is not the eligible shortlist.",
+  "groups": {
+    "Female": {
+      "applicant_job_instances": 75,
+      "selected_instances": 26,
+      "selection_rate_percent": 34.67
+    },
+    "Male": {
+      "applicant_job_instances": 75,
+      "selected_instances": 24,
+      "selection_rate_percent": 32.0
+    }
+  },
+  "minimum_to_maximum_selection_rate_ratio": 0.923,
+  "caution": "Synthetic data only. The ratio is a screening diagnostic, not proof of fairness or a legal compliance determination.",
+  "actual_eligible_shortlists": [
+    {
+      "job_id": "J001",
+      "job_title": "Senior Critical Care Specialist",
+      "eligible_applicants": 6,
+      "shortlisted_count": 6
+    },
+    {
+      "job_id": "J002",
+      "job_title": "Consultant Cardiologist",
+      "eligible_applicants": 6,
+      "shortlisted_count": 6
+    },
+    {
+      "job_id": "J003",
+      "job_title": "Consultant Pediatrician",
+      "eligible_applicants": 6,
+      "shortlisted_count": 6
+    },
+    {
+      "job_id": "J004",
+      "job_title": "Senior Anesthesiologist",
+      "eligible_applicants": 6,
+      "shortlisted_count": 6
+    },
+    {
+      "job_id": "J005",
+      "job_title": "Consultant Radiologist",
+      "eligible_applicants": 6,
+      "shortlisted_count": 6
+    }
+  ]
+}

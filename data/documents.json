@@ -1,0 +1,278 @@
+
+[
+  {
+    "doc_id": "FEE001",
+    "doc_type": "fee",
+    "college": "North Valley Medical College",
+    "state": "Haryana",
+    "quota": "All India",
+    "session_year": "2025-26",
+    "text": "North Valley Medical College, Haryana. MBBS annual tuition fee for the 2025-26 academic session under All India quota is INR 1450000. Annual hostel fee is INR 180000. These figures apply only to the 2025-26 session.",
+    "source_name": "north_valley_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE002",
+    "doc_type": "fee",
+    "college": "North Valley Medical College",
+    "state": "Haryana",
+    "quota": "All India",
+    "session_year": "2026-27",
+    "text": "North Valley Medical College, Haryana. MBBS annual tuition fee for the 2026-27 academic session under All India quota is INR 1520000. Annual hostel fee is INR 190000. These figures apply only to the 2026-27 session.",
+    "source_name": "north_valley_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE003",
+    "doc_type": "fee",
+    "college": "Eastern Lakes Medical Institute",
+    "state": "West Bengal",
+    "quota": "State",
+    "session_year": "2025-26",
+    "text": "Eastern Lakes Medical Institute, West Bengal. MBBS annual tuition fee for the 2025-26 academic session under State quota is INR 980000. Annual hostel fee is INR 120000. These figures apply only to the 2025-26 session.",
+    "source_name": "eastern_lakes_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE004",
+    "doc_type": "fee",
+    "college": "Eastern Lakes Medical Institute",
+    "state": "West Bengal",
+    "quota": "State",
+    "session_year": "2026-27",
+    "text": "Eastern Lakes Medical Institute, West Bengal. MBBS annual tuition fee for the 2026-27 academic session under State quota is INR 1050000. Annual hostel fee is INR 135000. These figures apply only to the 2026-27 session.",
+    "source_name": "eastern_lakes_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE005",
+    "doc_type": "fee",
+    "college": "Riverbend Institute of Medical Sciences",
+    "state": "Odisha",
+    "quota": "All India",
+    "session_year": "2025-26",
+    "text": "Riverbend Institute of Medical Sciences, Odisha. MBBS annual tuition fee for the 2025-26 academic session under All India quota is INR 1250000. Annual hostel fee is INR 150000. These figures apply only to the 2025-26 session.",
+    "source_name": "riverbend_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE006",
+    "doc_type": "fee",
+    "college": "Riverbend Institute of Medical Sciences",
+    "state": "Odisha",
+    "quota": "All India",
+    "session_year": "2026-27",
+    "text": "Riverbend Institute of Medical Sciences, Odisha. MBBS annual tuition fee for the 2026-27 academic session under All India quota is INR 1320000. Annual hostel fee is INR 165000. These figures apply only to the 2026-27 session.",
+    "source_name": "riverbend_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE007",
+    "doc_type": "fee",
+    "college": "Sunrise Government Medical College",
+    "state": "Rajasthan",
+    "quota": "State",
+    "session_year": "2025-26",
+    "text": "Sunrise Government Medical College, Rajasthan. MBBS annual tuition fee for the 2025-26 academic session under State quota is INR 750000. Annual hostel fee is INR 90000. These figures apply only to the 2025-26 session.",
+    "source_name": "sunrise_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE008",
+    "doc_type": "fee",
+    "college": "Sunrise Government Medical College",
+    "state": "Rajasthan",
+    "quota": "State",
+    "session_year": "2026-27",
+    "text": "Sunrise Government Medical College, Rajasthan. MBBS annual tuition fee for the 2026-27 academic session under State quota is INR 810000. Annual hostel fee is INR 100000. These figures apply only to the 2026-27 session.",
+    "source_name": "sunrise_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE009",
+    "doc_type": "fee",
+    "college": "Coastal City Medical College",
+    "state": "Tamil Nadu",
+    "quota": "Management",
+    "session_year": "2025-26",
+    "text": "Coastal City Medical College, Tamil Nadu. MBBS annual tuition fee for the 2025-26 academic session under Management quota is INR 1850000. Annual hostel fee is INR 200000. These figures apply only to the 2025-26 session.",
+    "source_name": "coastal_city_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE010",
+    "doc_type": "fee",
+    "college": "Coastal City Medical College",
+    "state": "Tamil Nadu",
+    "quota": "Management",
+    "session_year": "2026-27",
+    "text": "Coastal City Medical College, Tamil Nadu. MBBS annual tuition fee for the 2026-27 academic session under Management quota is INR 1940000. Annual hostel fee is INR 215000. These figures apply only to the 2026-27 session.",
+    "source_name": "coastal_city_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE011",
+    "doc_type": "fee",
+    "college": "Greenfield Medical University",
+    "state": "Karnataka",
+    "quota": "All India",
+    "session_year": "2025-26",
+    "text": "Greenfield Medical University, Karnataka. MBBS annual tuition fee for the 2025-26 academic session under All India quota is INR 1600000. Annual hostel fee is INR 175000. These figures apply only to the 2025-26 session.",
+    "source_name": "greenfield_fee_2025.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "FEE012",
+    "doc_type": "fee",
+    "college": "Greenfield Medical University",
+    "state": "Karnataka",
+    "quota": "All India",
+    "session_year": "2026-27",
+    "text": "Greenfield Medical University, Karnataka. MBBS annual tuition fee for the 2026-27 academic session under All India quota is INR 1680000. Annual hostel fee is INR 185000. These figures apply only to the 2026-27 session.",
+    "source_name": "greenfield_fee_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "BOND001",
+    "doc_type": "bond",
+    "college": null,
+    "state": "Haryana",
+    "quota": "All India",
+    "session_year": "2026-27",
+    "text": "Haryana MBBS service bond policy for the 2026-27 session. The compulsory service period is 2 years. The applicable bond amount is INR 1000000. This rule applies to the specified Haryana policy only.",
+    "source_name": "haryana_bond_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "BOND002",
+    "doc_type": "bond",
+    "college": null,
+    "state": "West Bengal",
+    "quota": "State",
+    "session_year": "2026-27",
+    "text": "West Bengal MBBS service bond policy for the 2026-27 session. The compulsory service period is 1 year. The applicable bond amount is INR 500000. This rule applies to the specified West Bengal policy only.",
+    "source_name": "west_bengal_bond_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "BOND003",
+    "doc_type": "bond",
+    "college": null,
+    "state": "Rajasthan",
+    "quota": "State",
+    "session_year": "2026-27",
+    "text": "Rajasthan MBBS service bond policy for the 2026-27 session. The compulsory service period is 2 years. The applicable bond amount is INR 750000. This rule applies to the specified Rajasthan policy only.",
+    "source_name": "rajasthan_bond_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "BOND004",
+    "doc_type": "bond",
+    "college": null,
+    "state": "Odisha",
+    "quota": "All India",
+    "session_year": "2026-27",
+    "text": "Odisha MBBS service bond policy for the 2026-27 session. The compulsory service period is 1 year. The applicable bond amount is INR 600000. This rule applies to the specified Odisha policy only.",
+    "source_name": "odisha_bond_2026.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE001",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "The National Medical Admission Handbook explains counselling registration procedures, choice filling, and seat allotment steps.",
+    "source_name": "admission_handbook.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE002",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "Medical college campus facilities include libraries, lecture halls, laboratories, and student recreation areas.",
+    "source_name": "campus_facilities.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE003",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "The MBBS curriculum includes anatomy, physiology, biochemistry, pathology, and clinical rotations.",
+    "source_name": "mbbs_curriculum.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE004",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "Students should check official counselling notifications for registration deadlines and document verification requirements.",
+    "source_name": "counselling_notifications.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE005",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "Medical education infrastructure includes teaching hospitals, clinical laboratories, and simulation training facilities.",
+    "source_name": "medical_infrastructure.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE006",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "The National Eligibility cum Entrance Test is used for admission to undergraduate medical programmes in India.",
+    "source_name": "neet_information.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE007",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "A medical internship provides supervised clinical experience in departments such as medicine, surgery, and paediatrics.",
+    "source_name": "internship_guide.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE008",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "The student welfare office coordinates accommodation support, counselling services, and extracurricular activities.",
+    "source_name": "student_welfare.pdf",
+    "status": "active"
+  },
+  {
+    "doc_id": "NOISE009",
+    "doc_type": "general",
+    "college": null,
+    "state": null,
+    "quota": null,
+    "session_year": null,
+    "text": "The academic calendar lists examination schedules, semester breaks, orientation programmes, and university holidays.",
+    "source_name": "academic_calendar.pdf",
+    "status": "active"
+  }
+]

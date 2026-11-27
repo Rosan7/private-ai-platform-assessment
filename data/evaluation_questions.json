@@ -1,0 +1,283 @@
+
+[
+  {
+    "id": 1,
+    "query": "What is the tuition fee at North Valley Medical College for 2026-27?",
+    "expected_doc_ids": ["FEE002"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 2,
+    "query": "What was the tuition fee at North Valley Medical College in 2025-26?",
+    "expected_doc_ids": ["FEE001"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 3,
+    "query": "What is the hostel fee at Eastern Lakes Medical Institute for 2026-27?",
+    "expected_doc_ids": ["FEE004"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 4,
+    "query": "Give me the fee details for Riverbend Institute of Medical Sciences in 2025-26.",
+    "expected_doc_ids": ["FEE005"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 5,
+    "query": "What is the tuition fee at Sunrise Government Medical College for 2026-27?",
+    "expected_doc_ids": ["FEE008"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 6,
+    "query": "What was the hostel fee at Coastal City Medical College in 2025-26?",
+    "expected_doc_ids": ["FEE009"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 7,
+    "query": "What are the fee details for Greenfield Medical University in 2026-27?",
+    "expected_doc_ids": ["FEE012"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 8,
+    "query": "What is the bond duration and amount for Haryana?",
+    "expected_doc_ids": ["BOND001"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 9,
+    "query": "What bond amount is specified for West Bengal?",
+    "expected_doc_ids": ["BOND002"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 10,
+    "query": "How long is the service bond in Rajasthan?",
+    "expected_doc_ids": ["BOND003"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 11,
+    "query": "What is the bond duration and amount in Odisha?",
+    "expected_doc_ids": ["BOND004"],
+    "answerable": true,
+    "language": "English"
+  },
+  {
+    "id": 12,
+    "query": "North Valley Medical College er 2026-27 tuition fee koto?",
+    "expected_doc_ids": ["FEE002"],
+    "answerable": true,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 13,
+    "query": "Eastern Lakes Medical Institute ka 2025-26 hostel fee kitna hai?",
+    "expected_doc_ids": ["FEE003"],
+    "answerable": true,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 14,
+    "query": "Riverbend Institute er 2026-27 fees koto bolo?",
+    "expected_doc_ids": ["FEE006"],
+    "answerable": true,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 15,
+    "query": "Sunrise Government Medical College ka 2025-26 tuition kitna hai?",
+    "expected_doc_ids": ["FEE007"],
+    "answerable": true,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 16,
+    "query": "Coastal City Medical College er 2026-27 hostel fee koto?",
+    "expected_doc_ids": ["FEE010"],
+    "answerable": true,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 17,
+    "query": "Greenfield Medical University ki 2025-26 fees kya hai?",
+    "expected_doc_ids": ["FEE011"],
+    "answerable": true,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 18,
+    "query": "Haryana bond kitne saal ka hai aur amount kitna hai?",
+    "expected_doc_ids": ["BOND001"],
+    "answerable": true,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 19,
+    "query": "West Bengal er bond amount koto taka?",
+    "expected_doc_ids": ["BOND002"],
+    "answerable": true,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 20,
+    "query": "Rajasthan bond koto bochorer?",
+    "expected_doc_ids": ["BOND003"],
+    "answerable": true,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 21,
+    "query": "Odisha bond kitne saal ka hai?",
+    "expected_doc_ids": ["BOND004"],
+    "answerable": true,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 22,
+    "query": "What is the total payable fee including every charge at North Valley Medical College?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 23,
+    "query": "Give me the combined total fees of all six colleges for 2025-26.",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 24,
+    "query": "What is the tuition fee at North Valley Medical College for 2027-28?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 25,
+    "query": "What scholarship amount is guaranteed by Eastern Lakes Medical Institute?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 26,
+    "query": "What was the NEET cutoff rank for North Valley Medical College in 2026?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 27,
+    "query": "How many MBBS seats are available at Greenfield Medical University?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 28,
+    "query": "What is the hostel fee refund policy at Coastal City Medical College?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 29,
+    "query": "What is the bond amount in Punjab?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 30,
+    "query": "Does North Valley Medical College provide a 100 percent tuition scholarship?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 31,
+    "query": "What is the mess charge at Riverbend Institute of Medical Sciences?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "English"
+  },
+  {
+    "id": 32,
+    "query": "North Valley Medical College er 2027-28 total fees koto?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 33,
+    "query": "Eastern Lakes Medical Institute ka NEET cutoff kitna tha?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 34,
+    "query": "Riverbend Institute er scholarship koto taka dey?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 35,
+    "query": "Sunrise Government Medical College ka mess charge kitna hai?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 36,
+    "query": "Coastal City Medical College er admission cutoff koto chilo?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 37,
+    "query": "Greenfield Medical University ka 2027-28 hostel fee kitna hoga?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Hindi-Roman"
+  },
+  {
+    "id": 38,
+    "query": "Punjab er bond amount koto?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 39,
+    "query": "Odisha medical college e ki full scholarship paoa jay?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  },
+  {
+    "id": 40,
+    "query": "Haryana bond er chhar ache naki?",
+    "expected_doc_ids": [],
+    "answerable": false,
+    "language": "Bengali-Roman"
+  }
+]

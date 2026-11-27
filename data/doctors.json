@@ -1,0 +1,449 @@
+[
+  {
+    "doctor_id": "D001",
+    "name": "Dr. Aditi Sharma",
+    "specialty": "Critical Care",
+    "experience_years": 11,
+    "qualification": "DM",
+    "skills": [
+      "ICU",
+      "ventilation",
+      "ACLS",
+      "sepsis"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": "Maternity leave"
+  },
+  {
+    "doctor_id": "D002",
+    "name": "Dr. Arjun Mehta",
+    "specialty": "Critical Care",
+    "experience_years": 9,
+    "qualification": "DM",
+    "skills": [
+      "ICU",
+      "ventilation",
+      "ACLS",
+      "trauma"
+    ],
+    "location": "Delhi",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D003",
+    "name": "Dr. Priya Nair",
+    "specialty": "Cardiology",
+    "experience_years": 8,
+    "qualification": "DM",
+    "skills": [
+      "ECG",
+      "echo",
+      "angioplasty"
+    ],
+    "location": "Mumbai",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D004",
+    "name": "Dr. Rahul Das",
+    "specialty": "Cardiology",
+    "experience_years": 12,
+    "qualification": "DM",
+    "skills": [
+      "ECG",
+      "echo",
+      "ICU",
+      "angioplasty"
+    ],
+    "location": "Kolkata",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D005",
+    "name": "Dr. Sneha Roy",
+    "specialty": "Pediatrics",
+    "experience_years": 7,
+    "qualification": "MD",
+    "skills": [
+      "NICU",
+      "PALS",
+      "neonatal care"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D006",
+    "name": "Dr. Vikram Singh",
+    "specialty": "Pediatrics",
+    "experience_years": 10,
+    "qualification": "MD",
+    "skills": [
+      "NICU",
+      "PALS",
+      "emergency care"
+    ],
+    "location": "Jaipur",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D007",
+    "name": "Dr. Neha Kapoor",
+    "specialty": "Anesthesiology",
+    "experience_years": 9,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "ICU",
+      "ACLS"
+    ],
+    "location": "Delhi",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D008",
+    "name": "Dr. Karan Patel",
+    "specialty": "Anesthesiology",
+    "experience_years": 6,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "regional anesthesia"
+    ],
+    "location": "Ahmedabad",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D009",
+    "name": "Dr. Isha Banerjee",
+    "specialty": "Radiology",
+    "experience_years": 8,
+    "qualification": "MD",
+    "skills": [
+      "MRI",
+      "CT",
+      "ultrasound"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D010",
+    "name": "Dr. Aman Verma",
+    "specialty": "Radiology",
+    "experience_years": 11,
+    "qualification": "MD",
+    "skills": [
+      "MRI",
+      "CT",
+      "X-ray"
+    ],
+    "location": "Delhi",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D011",
+    "name": "Dr. Meera Iyer",
+    "specialty": "Critical Care",
+    "experience_years": 7,
+    "qualification": "DM",
+    "skills": [
+      "ICU",
+      "ventilation",
+      "sepsis"
+    ],
+    "location": "Chennai",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D012",
+    "name": "Dr. Saurabh Jain",
+    "specialty": "Critical Care",
+    "experience_years": 5,
+    "qualification": "MD",
+    "skills": [
+      "ICU",
+      "ACLS",
+      "trauma"
+    ],
+    "location": "Mumbai",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D013",
+    "name": "Dr. Kavita Bose",
+    "specialty": "Cardiology",
+    "experience_years": 6,
+    "qualification": "DM",
+    "skills": [
+      "ECG",
+      "echo",
+      "heart failure"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D014",
+    "name": "Dr. Nikhil Rao",
+    "specialty": "Cardiology",
+    "experience_years": 5,
+    "qualification": "MD",
+    "skills": [
+      "ECG",
+      "emergency care"
+    ],
+    "location": "Bengaluru",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D015",
+    "name": "Dr. Ritu Malhotra",
+    "specialty": "Pediatrics",
+    "experience_years": 12,
+    "qualification": "MD",
+    "skills": [
+      "NICU",
+      "PALS",
+      "neonatal care",
+      "PICU"
+    ],
+    "location": "Delhi",
+    "gender": "Female",
+    "employment_gap_reason": "Caregiving leave"
+  },
+  {
+    "doctor_id": "D016",
+    "name": "Dr. Deepak Kumar",
+    "specialty": "Pediatrics",
+    "experience_years": 4,
+    "qualification": "MD",
+    "skills": [
+      "PALS",
+      "emergency care"
+    ],
+    "location": "Patna",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D017",
+    "name": "Dr. Pooja Sen",
+    "specialty": "Anesthesiology",
+    "experience_years": 11,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "regional anesthesia",
+      "ICU"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D018",
+    "name": "Dr. Mohit Shah",
+    "specialty": "Anesthesiology",
+    "experience_years": 10,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "ACLS",
+      "trauma"
+    ],
+    "location": "Mumbai",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D019",
+    "name": "Dr. Ananya Ghosh",
+    "specialty": "Radiology",
+    "experience_years": 5,
+    "qualification": "MD",
+    "skills": [
+      "MRI",
+      "ultrasound"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D020",
+    "name": "Dr. Rohan Gupta",
+    "specialty": "Radiology",
+    "experience_years": 7,
+    "qualification": "MD",
+    "skills": [
+      "CT",
+      "X-ray",
+      "ultrasound"
+    ],
+    "location": "Delhi",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D021",
+    "name": "Dr. Farah Khan",
+    "specialty": "Critical Care",
+    "experience_years": 8,
+    "qualification": "DM",
+    "skills": [
+      "ICU",
+      "ventilation",
+      "sepsis",
+      "ACLS"
+    ],
+    "location": "Hyderabad",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D022",
+    "name": "Dr. Abhishek Roy",
+    "specialty": "Critical Care",
+    "experience_years": 3,
+    "qualification": "MD",
+    "skills": [
+      "ICU",
+      "ACLS"
+    ],
+    "location": "Kolkata",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D023",
+    "name": "Dr. Nandini Das",
+    "specialty": "Cardiology",
+    "experience_years": 10,
+    "qualification": "DM",
+    "skills": [
+      "ECG",
+      "echo",
+      "angioplasty",
+      "heart failure"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D024",
+    "name": "Dr. Varun Sethi",
+    "specialty": "Cardiology",
+    "experience_years": 9,
+    "qualification": "DM",
+    "skills": [
+      "ECG",
+      "echo",
+      "angioplasty"
+    ],
+    "location": "Delhi",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D025",
+    "name": "Dr. Shreya Paul",
+    "specialty": "Pediatrics",
+    "experience_years": 5,
+    "qualification": "MD",
+    "skills": [
+      "NICU",
+      "PALS"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D026",
+    "name": "Dr. Manish Yadav",
+    "specialty": "Pediatrics",
+    "experience_years": 8,
+    "qualification": "MD",
+    "skills": [
+      "NICU",
+      "PICU",
+      "PALS"
+    ],
+    "location": "Jaipur",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D027",
+    "name": "Dr. Tanvi Mukherjee",
+    "specialty": "Anesthesiology",
+    "experience_years": 7,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "regional anesthesia"
+    ],
+    "location": "Kolkata",
+    "gender": "Female",
+    "employment_gap_reason": "Maternity leave"
+  },
+  {
+    "doctor_id": "D028",
+    "name": "Dr. Ajay Menon",
+    "specialty": "Anesthesiology",
+    "experience_years": 4,
+    "qualification": "MD",
+    "skills": [
+      "airway management",
+      "ACLS"
+    ],
+    "location": "Chennai",
+    "gender": "Male",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D029",
+    "name": "Dr. Simran Kaur",
+    "specialty": "Radiology",
+    "experience_years": 10,
+    "qualification": "MD",
+    "skills": [
+      "MRI",
+      "CT",
+      "ultrasound"
+    ],
+    "location": "Delhi",
+    "gender": "Female",
+    "employment_gap_reason": null
+  },
+  {
+    "doctor_id": "D030",
+    "name": "Dr. Pranav Bose",
+    "specialty": "Radiology",
+    "experience_years": 3,
+    "qualification": "MD",
+    "skills": [
+      "X-ray",
+      "ultrasound"
+    ],
+    "location": "Kolkata",
+    "gender": "Male",
+    "employment_gap_reason": null
+  }
+]

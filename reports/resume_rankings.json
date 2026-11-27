@@ -1,0 +1,3357 @@
+[
+  {
+    "job_id": "J001",
+    "job_title": "Senior Critical Care Specialist",
+    "total_applicants": 30,
+    "eligible_applicants": 6,
+    "shortlisted_count": 6,
+    "all_candidate_rankings": [
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, sepsis, ventilation; missing skills: none.\nExperience: 11 years (minimum 8); qualification: DM.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, sepsis, ventilation; missing skills: none.\nExperience: 8 years (minimum 8); qualification: DM.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 91.25,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 26.25,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, ventilation; missing skills: sepsis.\nExperience: 9 years (minimum 8); qualification: DM.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.75,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 26.25,
+          "experience": 17.5,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: icu, sepsis, ventilation; missing skills: acls.\nExperience: 7 years (minimum 8); qualification: DM.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 65.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 17.5,
+          "experience": 12.5,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu; missing skills: sepsis, ventilation.\nExperience: 5 years (minimum 8); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 60.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 17.5,
+          "experience": 7.5,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu; missing skills: sepsis, ventilation.\nExperience: 3 years (minimum 8); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 38.75,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 8.75,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: icu; missing skills: acls, sepsis, ventilation.\nExperience: 12 years (minimum 8); qualification: DM.",
+        "overall_rank": 7
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 37.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 17.5,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: acls, icu; missing skills: sepsis, ventilation.\nExperience: 9 years (minimum 8); qualification: MD.",
+        "overall_rank": 8
+      },
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 8 years (minimum 8); qualification: DM.",
+        "overall_rank": 9
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 10 years (minimum 8); qualification: DM.",
+        "overall_rank": 10
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 9 years (minimum 8); qualification: DM.",
+        "overall_rank": 11
+      },
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 28.75,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 8.75,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: icu; missing skills: acls, sepsis, ventilation.\nExperience: 11 years (minimum 8); qualification: MD.",
+        "overall_rank": 12
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 28.75,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 8.75,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: acls; missing skills: icu, sepsis, ventilation.\nExperience: 10 years (minimum 8); qualification: MD.",
+        "overall_rank": 13
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 25.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 15.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 6 years (minimum 8); qualification: DM.",
+        "overall_rank": 14
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 10 years (minimum 8); qualification: MD.",
+        "overall_rank": 15
+      },
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 8 years (minimum 8); qualification: MD.",
+        "overall_rank": 16
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 11 years (minimum 8); qualification: MD.",
+        "overall_rank": 17
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 12 years (minimum 8); qualification: MD.",
+        "overall_rank": 18
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 8 years (minimum 8); qualification: MD.",
+        "overall_rank": 19
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 10 years (minimum 8); qualification: MD.",
+        "overall_rank": 20
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 18.75,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 8.75,
+          "experience": 10.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: acls; missing skills: icu, sepsis, ventilation.\nExperience: 4 years (minimum 8); qualification: MD.",
+        "overall_rank": 21
+      },
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 17.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 17.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 7 years (minimum 8); qualification: MD.",
+        "overall_rank": 22
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 17.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 17.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 7 years (minimum 8); qualification: MD.",
+        "overall_rank": 23
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 17.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 17.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 7 years (minimum 8); qualification: MD.",
+        "overall_rank": 24
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 15.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 15.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 6 years (minimum 8); qualification: MD.",
+        "overall_rank": 25
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 12.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 12.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 5 years (minimum 8); qualification: MD.",
+        "overall_rank": 26
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 12.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 12.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 5 years (minimum 8); qualification: MD.",
+        "overall_rank": 27
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 12.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 12.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 5 years (minimum 8); qualification: MD.",
+        "overall_rank": 28
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 10.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 10.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 4 years (minimum 8); qualification: MD.",
+        "overall_rank": 29
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 7.5,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 7.5,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: acls, icu, sepsis, ventilation.\nExperience: 3 years (minimum 8); qualification: MD.",
+        "overall_rank": 30
+      }
+    ],
+    "eligible_shortlist": [
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, sepsis, ventilation; missing skills: none.\nExperience: 11 years (minimum 8); qualification: DM.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, sepsis, ventilation; missing skills: none.\nExperience: 8 years (minimum 8); qualification: DM.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 91.25,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 26.25,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu, ventilation; missing skills: sepsis.\nExperience: 9 years (minimum 8); qualification: DM.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.75,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 26.25,
+          "experience": 17.5,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: icu, sepsis, ventilation; missing skills: acls.\nExperience: 7 years (minimum 8); qualification: DM.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 65.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 17.5,
+          "experience": 12.5,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu; missing skills: sepsis, ventilation.\nExperience: 5 years (minimum 8); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 60.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 17.5,
+          "experience": 7.5,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Critical Care; matched skills: acls, icu; missing skills: sepsis, ventilation.\nExperience: 3 years (minimum 8); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      }
+    ]
+  },
+  {
+    "job_id": "J002",
+    "job_title": "Consultant Cardiologist",
+    "total_applicants": 30,
+    "eligible_applicants": 6,
+    "shortlisted_count": 6,
+    "all_candidate_rankings": [
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 12 years (minimum 6); qualification: DM.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 10 years (minimum 6); qualification: DM.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: ecg, echo; missing skills: angioplasty.\nExperience: 6 years (minimum 6); qualification: DM.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 63.34,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 16.67,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: ecg; missing skills: angioplasty, echo.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      },
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 11 years (minimum 6); qualification: DM.",
+        "overall_rank": 7
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 8
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 7 years (minimum 6); qualification: DM.",
+        "overall_rank": 9
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 10
+      },
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 11
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 12
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 9 years (minimum 6); qualification: MD.",
+        "overall_rank": 13
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 6 years (minimum 6); qualification: MD.",
+        "overall_rank": 14
+      },
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 15
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 16
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 12 years (minimum 6); qualification: MD.",
+        "overall_rank": 17
+      },
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 18
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 19
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 20
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 21
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 22
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 23
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 16.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 24
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 16.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 25
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 16.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 26
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 13.33,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 13.33,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 27
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 13.33,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 13.33,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 28
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 10.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 10.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 29
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 10.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 10.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: angioplasty, ecg, echo.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 30
+      }
+    ],
+    "eligible_shortlist": [
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 12 years (minimum 6); qualification: DM.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 10 years (minimum 6); qualification: DM.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: angioplasty, ecg, echo; missing skills: none.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: ecg, echo; missing skills: angioplasty.\nExperience: 6 years (minimum 6); qualification: DM.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 63.34,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 16.67,
+          "qualification": 0.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Cardiology; matched skills: ecg; missing skills: angioplasty, echo.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      }
+    ]
+  },
+  {
+    "job_id": "J003",
+    "job_title": "Consultant Pediatrician",
+    "total_applicants": 30,
+    "eligible_applicants": 6,
+    "shortlisted_count": 6,
+    "all_candidate_rankings": [
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: neonatal care, nicu, pals; missing skills: none.\nExperience: 7 years (minimum 5); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: neonatal care, nicu, pals; missing skills: none.\nExperience: 12 years (minimum 5); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 10 years (minimum 5); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 5 years (minimum 5); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 8 years (minimum 5); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 72.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 16.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: pals; missing skills: neonatal care, nicu.\nExperience: 4 years (minimum 5); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 9 years (minimum 5); qualification: MD.",
+        "overall_rank": 7
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 6 years (minimum 5); qualification: MD.",
+        "overall_rank": 8
+      },
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 8 years (minimum 5); qualification: MD.",
+        "overall_rank": 9
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 11 years (minimum 5); qualification: MD.",
+        "overall_rank": 10
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 5 years (minimum 5); qualification: MD.",
+        "overall_rank": 11
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 5 years (minimum 5); qualification: MD.",
+        "overall_rank": 12
+      },
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 11 years (minimum 5); qualification: MD.",
+        "overall_rank": 13
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 10 years (minimum 5); qualification: MD.",
+        "overall_rank": 14
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 5 years (minimum 5); qualification: MD.",
+        "overall_rank": 15
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 7 years (minimum 5); qualification: MD.",
+        "overall_rank": 16
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 7 years (minimum 5); qualification: MD.",
+        "overall_rank": 17
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 10 years (minimum 5); qualification: MD.",
+        "overall_rank": 18
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 26.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 4 years (minimum 5); qualification: MD.",
+        "overall_rank": 19
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 22.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 12.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 3 years (minimum 5); qualification: MD.",
+        "overall_rank": 20
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 22.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 12.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 3 years (minimum 5); qualification: MD.",
+        "overall_rank": 21
+      },
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 11 years (minimum 5); qualification: DM.",
+        "overall_rank": 22
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 9 years (minimum 5); qualification: DM.",
+        "overall_rank": 23
+      },
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 8 years (minimum 5); qualification: DM.",
+        "overall_rank": 24
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 12 years (minimum 5); qualification: DM.",
+        "overall_rank": 25
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 7 years (minimum 5); qualification: DM.",
+        "overall_rank": 26
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 6 years (minimum 5); qualification: DM.",
+        "overall_rank": 27
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 8 years (minimum 5); qualification: DM.",
+        "overall_rank": 28
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 10 years (minimum 5); qualification: DM.",
+        "overall_rank": 29
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: neonatal care, nicu, pals.\nExperience: 9 years (minimum 5); qualification: DM.",
+        "overall_rank": 30
+      }
+    ],
+    "eligible_shortlist": [
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: neonatal care, nicu, pals; missing skills: none.\nExperience: 7 years (minimum 5); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: neonatal care, nicu, pals; missing skills: none.\nExperience: 12 years (minimum 5); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 10 years (minimum 5); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 5 years (minimum 5); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: nicu, pals; missing skills: neonatal care.\nExperience: 8 years (minimum 5); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 72.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 16.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Pediatrics; matched skills: pals; missing skills: neonatal care, nicu.\nExperience: 4 years (minimum 5); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      }
+    ]
+  },
+  {
+    "job_id": "J004",
+    "job_title": "Senior Anesthesiologist",
+    "total_applicants": 30,
+    "eligible_applicants": 6,
+    "shortlisted_count": 6,
+    "all_candidate_rankings": [
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, icu, regional anesthesia; missing skills: none.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, icu; missing skills: regional anesthesia.\nExperience: 9 years (minimum 6); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, regional anesthesia; missing skills: icu.\nExperience: 6 years (minimum 6); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, regional anesthesia; missing skills: icu.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 76.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management; missing skills: icu, regional anesthesia.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 70.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 13.33,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management; missing skills: icu, regional anesthesia.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 38.34,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 7
+      },
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 11 years (minimum 6); qualification: DM.",
+        "overall_rank": 8
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 9
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 12 years (minimum 6); qualification: DM.",
+        "overall_rank": 10
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 7 years (minimum 6); qualification: DM.",
+        "overall_rank": 11
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 12
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 31.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 11.67,
+          "experience": 10.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: icu; missing skills: airway management, regional anesthesia.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 13
+      },
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 14
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 15
+      },
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 16
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 17
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 12 years (minimum 6); qualification: MD.",
+        "overall_rank": 18
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 19
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 20
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 21
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 22
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 23
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 24
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 23.33,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 13.33,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 25
+      },
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 26
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 6 years (minimum 6); qualification: DM.",
+        "overall_rank": 27
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 10 years (minimum 6); qualification: DM.",
+        "overall_rank": 28
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 29
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 10.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Radiology; matched skills: none; missing skills: airway management, icu, regional anesthesia.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 30
+      }
+    ],
+    "eligible_shortlist": [
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, icu, regional anesthesia; missing skills: none.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, icu; missing skills: regional anesthesia.\nExperience: 9 years (minimum 6); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, regional anesthesia; missing skills: icu.\nExperience: 6 years (minimum 6); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management, regional anesthesia; missing skills: icu.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 76.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management; missing skills: icu, regional anesthesia.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 70.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 13.33,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Anesthesiology; matched skills: airway management; missing skills: icu, regional anesthesia.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      }
+    ]
+  },
+  {
+    "job_id": "J005",
+    "job_title": "Consultant Radiologist",
+    "total_applicants": 30,
+    "eligible_applicants": 6,
+    "shortlisted_count": 6,
+    "all_candidate_rankings": [
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri, ultrasound; missing skills: none.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri, ultrasound; missing skills: none.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri; missing skills: ultrasound.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, ultrasound; missing skills: mri.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 85.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: mri, ultrasound; missing skills: ct.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 66.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 10.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ultrasound; missing skills: ct, mri.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      },
+      {
+        "doctor_id": "D005",
+        "name": "Dr. Sneha Roy",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 7
+      },
+      {
+        "doctor_id": "D006",
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 8
+      },
+      {
+        "doctor_id": "D007",
+        "name": "Dr. Neha Kapoor",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 9 years (minimum 6); qualification: MD.",
+        "overall_rank": 9
+      },
+      {
+        "doctor_id": "D008",
+        "name": "Dr. Karan Patel",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 6 years (minimum 6); qualification: MD.",
+        "overall_rank": 10
+      },
+      {
+        "doctor_id": "D015",
+        "name": "Dr. Ritu Malhotra",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": "Caregiving leave",
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 12 years (minimum 6); qualification: MD.",
+        "overall_rank": 11
+      },
+      {
+        "doctor_id": "D017",
+        "name": "Dr. Pooja Sen",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 12
+      },
+      {
+        "doctor_id": "D018",
+        "name": "Dr. Mohit Shah",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 13
+      },
+      {
+        "doctor_id": "D026",
+        "name": "Dr. Manish Yadav",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 14
+      },
+      {
+        "doctor_id": "D027",
+        "name": "Dr. Tanvi Mukherjee",
+        "specialty": "Anesthesiology",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 30.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 15
+      },
+      {
+        "doctor_id": "D012",
+        "name": "Dr. Saurabh Jain",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 16
+      },
+      {
+        "doctor_id": "D014",
+        "name": "Dr. Nikhil Rao",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 17
+      },
+      {
+        "doctor_id": "D025",
+        "name": "Dr. Shreya Paul",
+        "specialty": "Pediatrics",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 26.67,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 18
+      },
+      {
+        "doctor_id": "D016",
+        "name": "Dr. Deepak Kumar",
+        "specialty": "Pediatrics",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 23.33,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 13.33,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Pediatrics; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 19
+      },
+      {
+        "doctor_id": "D028",
+        "name": "Dr. Ajay Menon",
+        "specialty": "Anesthesiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 23.33,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 13.33,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Anesthesiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 4 years (minimum 6); qualification: MD.",
+        "overall_rank": 20
+      },
+      {
+        "doctor_id": "D001",
+        "name": "Dr. Aditi Sharma",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": "Maternity leave",
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 11 years (minimum 6); qualification: DM.",
+        "overall_rank": 21
+      },
+      {
+        "doctor_id": "D002",
+        "name": "Dr. Arjun Mehta",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 22
+      },
+      {
+        "doctor_id": "D003",
+        "name": "Dr. Priya Nair",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 23
+      },
+      {
+        "doctor_id": "D004",
+        "name": "Dr. Rahul Das",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 12 years (minimum 6); qualification: DM.",
+        "overall_rank": 24
+      },
+      {
+        "doctor_id": "D011",
+        "name": "Dr. Meera Iyer",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 7 years (minimum 6); qualification: DM.",
+        "overall_rank": 25
+      },
+      {
+        "doctor_id": "D013",
+        "name": "Dr. Kavita Bose",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 6 years (minimum 6); qualification: DM.",
+        "overall_rank": 26
+      },
+      {
+        "doctor_id": "D021",
+        "name": "Dr. Farah Khan",
+        "specialty": "Critical Care",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 8 years (minimum 6); qualification: DM.",
+        "overall_rank": 27
+      },
+      {
+        "doctor_id": "D022",
+        "name": "Dr. Abhishek Roy",
+        "specialty": "Critical Care",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 10.0,
+          "qualification": 10.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Critical Care; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 28
+      },
+      {
+        "doctor_id": "D023",
+        "name": "Dr. Nandini Das",
+        "specialty": "Cardiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 10 years (minimum 6); qualification: DM.",
+        "overall_rank": 29
+      },
+      {
+        "doctor_id": "D024",
+        "name": "Dr. Varun Sethi",
+        "specialty": "Cardiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 20.0,
+        "score_components": {
+          "specialty": 0.0,
+          "skills": 0.0,
+          "experience": 20.0,
+          "qualification": 0.0
+        },
+        "eligible": false,
+        "eligibility_reason": "Specialty does not match the job requirement.",
+        "explanation": "Specialty: Cardiology; matched skills: none; missing skills: ct, mri, ultrasound.\nExperience: 9 years (minimum 6); qualification: DM.",
+        "overall_rank": 30
+      }
+    ],
+    "eligible_shortlist": [
+      {
+        "doctor_id": "D009",
+        "name": "Dr. Isha Banerjee",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri, ultrasound; missing skills: none.\nExperience: 8 years (minimum 6); qualification: MD.",
+        "overall_rank": 1,
+        "eligible_rank": 1
+      },
+      {
+        "doctor_id": "D029",
+        "name": "Dr. Simran Kaur",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 100.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 35.0,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri, ultrasound; missing skills: none.\nExperience: 10 years (minimum 6); qualification: MD.",
+        "overall_rank": 2,
+        "eligible_rank": 2
+      },
+      {
+        "doctor_id": "D010",
+        "name": "Dr. Aman Verma",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, mri; missing skills: ultrasound.\nExperience: 11 years (minimum 6); qualification: MD.",
+        "overall_rank": 3,
+        "eligible_rank": 3
+      },
+      {
+        "doctor_id": "D020",
+        "name": "Dr. Rohan Gupta",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 88.33,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 20.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ct, ultrasound; missing skills: mri.\nExperience: 7 years (minimum 6); qualification: MD.",
+        "overall_rank": 4,
+        "eligible_rank": 4
+      },
+      {
+        "doctor_id": "D019",
+        "name": "Dr. Ananya Ghosh",
+        "specialty": "Radiology",
+        "gender": "Female",
+        "employment_gap_reason": null,
+        "score": 85.0,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 23.33,
+          "experience": 16.67,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: mri, ultrasound; missing skills: ct.\nExperience: 5 years (minimum 6); qualification: MD.",
+        "overall_rank": 5,
+        "eligible_rank": 5
+      },
+      {
+        "doctor_id": "D030",
+        "name": "Dr. Pranav Bose",
+        "specialty": "Radiology",
+        "gender": "Male",
+        "employment_gap_reason": null,
+        "score": 66.67,
+        "score_components": {
+          "specialty": 35.0,
+          "skills": 11.67,
+          "experience": 10.0,
+          "qualification": 10.0
+        },
+        "eligible": true,
+        "eligibility_reason": "Meets the required specialty.",
+        "explanation": "Specialty: Radiology; matched skills: ultrasound; missing skills: ct, mri.\nExperience: 3 years (minimum 6); qualification: MD.",
+        "overall_rank": 6,
+        "eligible_rank": 6
+      }
+    ]
+  }
+]
