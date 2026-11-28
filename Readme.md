@@ -10,9 +10,16 @@ fairness evaluation without external AI APIs.
 ### Prerequisites
 - Python 3.11
 - Internet connection for the initial dependency and model download
-- No GPU or paid API key required
+- No GPU or paid API key required\
 
-### 1. Create a virtual environment (recommended)
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Rosan7/private-ai-platform-assessment.git
+cd private-ai-platform-assessment
+```
+
+### 2. Create a virtual environment (recommended)
 
 ```bash
 python -m venv venv
