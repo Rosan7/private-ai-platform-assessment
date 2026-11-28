@@ -36,6 +36,24 @@ Activate on Linux/macOS:
 ```bash
 source venv/bin/activate
 ```
+### Windows PowerShell Troubleshooting
+
+If virtual environment activation fails because script
+execution is disabled, run:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+.\venv\Scripts\Activate.ps1
+```
+
+This setting applies only to the current terminal session.
+
+Alternatively, run the project without activation:
+
+```powershell
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe run_all.py
+```
 
 ### 2. Install dependencies
 
